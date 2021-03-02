@@ -9,13 +9,23 @@
 * 4 - Programme:
 * 4.1 - Principe:
 * 4.2 - Code:
+* 4.2.1 - Connexion:
+* 4.2.2 - Formulaire:
+* 4.2.3 - Traitement:
+* 4.2.4 - Détail:
+* 4.2.5 - CSS Formulaire:
+* 4.2.6 - CSS Détail:
+* 4.2.7 - CSS Impression:
 * 5 - Routeur D-Link:
+* 5.1 - But:
+* 5.2 - Mise en place:
+* 5.3 - Index:
 * 6 - Insertion sur le site Zappvion:
 * 7 - Améliorations:
 * 8 - Conclusion:
 * 9 - Liens:
 # 1 - But:
-L’objectif est de faire une page web qui va chercher les mesures dans la base données de la station météo par rapport aux conditions et à la période date et heure souhaiter, puis ensuite faire une moyenne qu'on affiche sur la page ou on propose à l’utilisateur de voir les mesures en détail. On va ensuite mettre ce programme sur le site zappvion qu'on va mettre sur un pc qui sera cabler à un routeur D-Link qui nous fait le wifi pour se connecter.
+L’objectif est de faire une page web qui va chercher les mesures dans la base données de la station météo par rapport aux conditions et à la période date et heure souhaiter, puis ensuite faire une moyenne qu'on affiche sur la page ou on propose à l’utilisateur de voir les mesures en détail.
 
 # 2 - Objectifs:
 Faire une page html avec un formulaire pour filtrer les mesures de la base de donnée.
@@ -73,15 +83,36 @@ La partie de l'impression est de faire une mise page pour l'impression du tablea
 img
 
 # 4 - Programme:
-## 4.1 - Principe:
-Mon programme est constitué de 4 fichiers php.
-
-Le premier s’est celui de connexion. Il va nous permettre d’initialiser toutes les sessions et redirige directement sur la page du formulaire.
-Le deuxième s’est celui du formulaire. On va afficher le formulaire pour que l'utilisateur puisse choisir la période date / heure et les conditions qu'il souhaite. Un fois que sait valider on va pouvoir aller chercher les mesures dans la base de données avec les critères choisit par l'utilisateur et afficher la moyenne des mesures et proposer à l'utilisateur de voir le détail.
-Le troisième s'est le traitement. Après avoir reçu les critères, il va aller chercher dans la base de données toutes les mesures qui correspond aux caractéritiques demandé. Ensuite, on controle s'il n'y a pas d'erreur, si il y en a une on l'affiche à l'utilisateur.
-Le quatrième s'est le détail des mesures. Après avoir valider détail, Il va nous rediriger sur un tableau avec chaque ligne une mesures avec les informations qu'on a demandé à la page du formulaire qui seront triées par l'ordre des dates croissant.
-## 4.2 - Code:
 # 5 - Routeur D-Link:
+## 5.1 - But:
+L'objectif est de mettre les dossiers du site sur un autre pc et qu'on puisse se connecter à ce dernier via le wifi.
+
+## 5.2 - Mise en place:
+## 5.3 - Index:
+
+
+IP:
+
+D-Link: 192.168.4.1
+
+Site: 192.168.4.2
+
+
+
+D-Link:
+
+Nom: admin
+
+Mot de passe: meteo
+
+
+
+SSID:
+
+Nom: dlink-meteo
+
+Mot de passe: ViveLesELO16x
+
 # 6 - Insertion sur le site Zappvion:
 # 7 - Améliorations:
 # 8 - Conclusion:
