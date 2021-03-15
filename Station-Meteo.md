@@ -183,5 +183,5 @@ Pour l'impression il fallait enlever le bouton "Retour" pour cela je l'ai juste 
 Le programme que j'ai fait fonctionne bien et quand je l'ai inséré sur le site Zappvion je l'ai adapté au format du site. Mais le gros problème dans tout ça c'est le serveur car le Windows XP a beaucoup de peine et fonctionne au ralenti. 
 
 # 9 - Liens :
-Le GitLab: http://172.16.32.230/Montandon/station-meteo-mom
+Le GitLab: http://172.16.32.230/Montandon/station-meteo-mom<br>
 Le XWiki: https://xwiki.serverelo.org/xwiki/bin/view/Centre%20de%20Formation%20ELO/Projets/StationMeteo%20MOM/
